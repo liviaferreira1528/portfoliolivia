@@ -8,35 +8,30 @@
     <title>Lívia Ferreira | Portfólio</title>
 
     <!-- Google Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,900;1,400&family=Inter:wght@200;300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     
     <!-- CSS -->
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <!-- ABERTURA CINEMATOGRÁFICA -->
+    <!-- ABERTURA -->
     <div class="preloader">
         <div class="preloader-particles"></div>
         <div class="preloader-content">
             <div class="preloader-logo">
-                <img src="logo-livia.png" alt="Lívia Ferreira">
+                <img src="assets/logo-livia.webp" alt="Lívia Ferreira">
             </div>
             <div class="preloader-subtitle">Portfólio</div>
             <div class="preloader-progress">
                 <div class="preloader-bar"></div>
             </div>
-            <div class="preloader-text">Carregando experiência...</div>
+            <div class="preloader-text">Carregando...</div>
         </div>
     </div>
 
-    <!-- CURSOR CUSTOMIZADO -->
-    <div class="cursor-dot"></div>
-    <div class="cursor-outline"></div>
-
-    <!-- CONTEÚDO PRINCIPAL -->
+    <!-- CONTEÚDO -->
     <div class="main-content">
-        <!-- BARRA DE PROGRESSO -->
         <div class="scroll-progress"></div>
 
         <!-- BOTÕES FLUTUANTES -->
@@ -48,16 +43,31 @@
         <!-- NAVBAR -->
         <nav id="navbar">
             <div class="logo">
-                <img src="logo-livia.png" alt="Lívia Ferreira">
+                <img src="assets/logo-livia.webp" alt="Lívia Ferreira">
             </div>
             <div class="nav-links">
-                <a href="#sobre">Sobre</a>
-                <a href="#habilidades">Habilidades</a>
                 <a href="#projetos">Projetos</a>
+                <a href="#habilidades">Habilidades</a>
+                <a href="#sobre">Sobre</a>
                 <a href="#formacao">Formação</a>
                 <a href="#contato">Contato</a>
             </div>
+            <!-- Menu Mobile -->
+            <div class="mobile-menu-btn" id="mobileMenuBtn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
         </nav>
+
+        <!-- Menu Mobile -->
+        <div class="mobile-menu" id="mobileMenu">
+            <a href="#projetos">Projetos</a>
+            <a href="#habilidades">Habilidades</a>
+            <a href="#sobre">Sobre</a>
+            <a href="#formacao">Formação</a>
+            <a href="#contato">Contato</a>
+        </div>
 
         <main>
             <!-- HERO -->
@@ -69,7 +79,7 @@
                         <span class="highlight">Lívia Ferreira</span>
                     </h1>
                     <p class="hero-subtitle">Técnico em Informática</p>
-                    <p>Estudante apaixonada por desenvolvimento web e design digital. Especializada em criar interfaces organizadas e funcionais, combinando HTML, CSS e criatividade para transformar ideias em experiências digitais marcantes.</p>
+                    <p>Estudante apaixonada por desenvolvimento web e design digital. Especializada em criar interfaces organizadas e funcionais, combinando HTML, CSS e criatividade.</p>
 
                     <div class="hero-stats">
                         <div class="stat-item">
@@ -92,47 +102,79 @@
                     </div>
                 </div>
                 <div class="hero-image-area">
-                    <img src="download.jpg" alt="Lívia Ferreira" style="width: 100%; height: 100%; object-fit: cover;">
+                    <img src="assets/minha-foto.webp" alt="Lívia Ferreira" style="width: 100%; height: 100%; object-fit: cover;">
                 </div>
             </section>
 
-            <!-- SOBRE -->
-            <section id="sobre">
+            <!-- PROJETOS -->
+            <section id="projetos">
                 <div class="section-header">
-                    <div class="section-number">01 — Sobre</div>
-                    <h2>Conheça Minha História</h2>
-                    <p>Estudante de Técnico em Informática com paixão por desenvolvimento web e design</p>
+                    <div class="section-number">01 — Projetos</div>
+                    <h2>Trabalhos em Destaque</h2>
+                    <p>Seleção dos meus principais projetos</p>
+                    <a href="https://github.com/liviaferreira1528" target="_blank" class="github-link">
+                        <span>→</span> Ver todos no GitHub
+                    </a>
                 </div>
 
-                <div class="about-grid">
-                    <div class="about-text">
-                        <h3>Minha Jornada</h3>
-                        <p>Tenho 17 anos e estudo na EEEP Professora Luiza de Teodoro Vieira, em Pacatuba-CE, cursando Ensino Médio Integrado ao Técnico em Informática. Desde que iniciei o curso em 2024, descobri minha paixão por criar experiências digitais que unem estética e funcionalidade.</p>
-
-                        <p>Minha abordagem combina organização, criatividade e atenção aos detalhes. Acredito que as melhores soluções são aquelas que facilitam a vida das pessoas através de interfaces bem projetadas e código limpo.</p>
-
-                        <p>Busco constantemente aprender novas tecnologias e aprimorar minhas habilidades através de cursos, projetos acadêmicos e prática contínua. Atualmente, estou em busca de uma oportunidade de estágio para aplicar e expandir meus conhecimentos na área de desenvolvimento web e design.</p>
+                <div class="projects-grid">
+                    <div class="project-card">
+                        <div class="project-image-photo">
+                            <img src="assets/projeto1.webp" alt="Páginas Web" onerror="this.src='https://via.placeholder.com/600x400/c9a87c/ffffff?text=Projeto+Web'">
+                        </div>
+                        <div class="project-content">
+                            <div class="project-tags">
+                                <span class="tag">HTML</span>
+                                <span class="tag">CSS</span>
+                            </div>
+                            <h3>Páginas Web</h3>
+                            <p>Desenvolvimento de sites utilizando HTML e CSS, com foco em organização e design limpo.</p>
+                            <div class="project-tech">Tech: HTML5, CSS3</div>
+                        </div>
                     </div>
 
-                    <div>
-                        <div class="info-card">
-                            <h4>Formação</h4>
-                            <p><strong>Técnico em Informática (Integral)</strong></p>
-                            <p>EEEP Professora Luiza de Teodoro Vieira</p>
-                            <p>2024 — 2026 (Cursando 3º ano)</p>
+                    <div class="project-card">
+                        <div class="project-image-photo">
+                            <img src="assets/projeto2.webp" alt="Design Digital" onerror="this.src='https://via.placeholder.com/600x400/e8dcc8/666666?text=Design+Digital'">
                         </div>
-
-                        <div class="info-card">
-                            <h4>Áreas de Interesse</h4>
-                            <p>• Desenvolvimento Web Front-end</p>
-                            <p>• Design de Interfaces (UI)</p>
-                            <p>• Criação de Layouts Responsivos</p>
-                            <p>• Desenvolvimento de Aplicativos</p>
+                        <div class="project-content">
+                            <div class="project-tags">
+                                <span class="tag">Design</span>
+                                <span class="tag">UI</span>
+                            </div>
+                            <h3>Design Digital</h3>
+                            <p>Criação de layouts e elementos visuais para páginas web.</p>
+                            <div class="project-tech">Ferramentas: Canva</div>
                         </div>
+                    </div>
 
-                        <div class="info-card">
-                            <h4>Objetivo</h4>
-                            <p>Busco uma oportunidade de estágio na área de Informática, com foco em desenvolvimento web e design, para aplicar meus conhecimentos e desenvolver minhas habilidades profissionais em um ambiente real de trabalho.</p>
+                    <div class="project-card">
+                        <div class="project-image-photo">
+                            <img src="assets/projeto3.webp" alt="App de Turismo" onerror="this.src='https://via.placeholder.com/600x400/a68a64/ffffff?text=App+Mobile'">
+                        </div>
+                        <div class="project-content">
+                            <div class="project-tags">
+                                <span class="tag">Figma</span>
+                                <span class="tag">Mobile</span>
+                            </div>
+                            <h3>Protótipo de App</h3>
+                            <p>Protótipo de aplicativo desenvolvido em Figma.</p>
+                            <div class="project-tech">Tech: Figma</div>
+                        </div>
+                    </div>
+
+                    <div class="project-card">
+                        <div class="project-image-photo">
+                            <img src="assets/projeto4.webp" alt="Projetos Acadêmicos" onerror="this.src='https://via.placeholder.com/600x400/d4af7a/333333?text=Projetos'">
+                        </div>
+                        <div class="project-content">
+                            <div class="project-tags">
+                                <span class="tag">HTML</span>
+                                <span class="tag">CSS</span>
+                            </div>
+                            <h3>Projetos Acadêmicos</h3>
+                            <p>Diversos projetos desenvolvidos durante o curso técnico.</p>
+                            <div class="project-tech">Tech: HTML5, CSS3, Web Design</div>
                         </div>
                     </div>
                 </div>
@@ -143,7 +185,7 @@
                 <div class="section-header">
                     <div class="section-number">02 — Habilidades</div>
                     <h2>Arsenal Tecnológico</h2>
-                    <p>Tecnologias e ferramentas que domino no meu dia a dia</p>
+                    <p>Tecnologias que domino</p>
                 </div>
 
                 <div class="skills-container">
@@ -153,9 +195,8 @@
                         <ul class="skill-list">
                             <li>HTML5</li>
                             <li>CSS3</li>
-                            <li>Desenvolvimento Web</li>
-                            <li>Noções de JavaScript</li>
-                            <li>Responsividade (Mobile First)</li>
+                            <li>JavaScript</li>
+                            <li>Responsividade</li>
                         </ul>
                     </div>
 
@@ -163,10 +204,9 @@
                         <span class="skill-icon">◇</span>
                         <h3>Design Digital</h3>
                         <ul class="skill-list">
-                            <li>Design de Interfaces (UI)</li>
-                            <li>Criação de Layouts</li>
+                            <li>UI Design</li>
+                            <li>Layouts</li>
                             <li>Edição de Imagens</li>
-                            <li>Organização de Conteúdo</li>
                         </ul>
                     </div>
 
@@ -175,8 +215,7 @@
                         <h3>Ferramentas</h3>
                         <ul class="skill-list">
                             <li>FlutterFlow</li>
-                            <li>Informática Básica</li>
-                            <li>Ferramentas de Design</li>
+                            <li>VS Code</li>
                             <li>Prototipagem</li>
                         </ul>
                     </div>
@@ -186,7 +225,7 @@
                         <h3>Idiomas</h3>
                         <ul class="skill-list">
                             <li>Português (Nativo)</li>
-                            <li>Inglês (A1 ao B2 - CLM)</li>
+                            <li>Inglês (A1 ao A2 - CLM)</li>
                             <li>Inglês para Viagem</li>
                         </ul>
                     </div>
@@ -198,9 +237,6 @@
                             <li>Criatividade</li>
                             <li>Organização</li>
                             <li>Trabalho em Equipe</li>
-                            <li>Atenção aos Detalhes</li>
-                            <li>Comunicação</li>
-                            <li>Facilidade de Aprendizado</li>
                         </ul>
                     </div>
 
@@ -209,72 +245,47 @@
                         <h3>Em Aprendizado</h3>
                         <ul class="skill-list">
                             <li>JavaScript Avançado</li>
-                            <li>Frameworks CSS</li>
+                            <li>Frameworks</li>
                             <li>UX Design</li>
-                            <li>Acessibilidade Web</li>
                         </ul>
                     </div>
                 </div>
             </section>
 
-            <!-- PROJETOS -->
-            <section id="projetos">
+            <!-- SOBRE -->
+            <section id="sobre">
                 <div class="section-header">
-                    <div class="section-number">03 — Projetos</div>
-                    <h2>Trabalhos em Destaque</h2>
-                    <p>Seleção dos meus principais projetos acadêmicos e pessoais</p>
+                    <div class="section-number">03 — Sobre</div>
+                    <h2>Minha História</h2>
+                    <p>Estudante de Técnico em Informática</p>
                 </div>
 
-                <div class="projects-grid">
-                    <div class="project-card">
-                        <div class="project-image web">∴</div>
-                        <div class="project-content">
-                            <div class="project-tags">
-                                <span class="tag">HTML</span>
-                                <span class="tag">CSS</span>
-                            </div>
-                            <h3>Páginas Web</h3>
-                            <p>Desenvolvimento de sites utilizando HTML e CSS, com foco em organização do conteúdo e design limpo. Aplicação de conceitos de responsividade e boas práticas de desenvolvimento.</p>
-                            <div class="project-tech">Tech Stack: HTML5, CSS3</div>
-                        </div>
+                <div class="about-grid">
+                    <div class="about-text">
+                        <h3>Minha Jornada</h3>
+                        <p>Tenho 17 anos e estudo na EEEP Professora Luiza de Teodoro Vieira, em Pacatuba-CE. Desde 2024, descobri minha paixão por criar experiências digitais.</p>
+                        <p>Minha abordagem combina organização, criatividade e atenção aos detalhes.</p>
+                        <p>Busco uma oportunidade de estágio para aplicar e expandir meus conhecimentos.</p>
                     </div>
 
-                    <div class="project-card">
-                        <div class="project-image database">◇</div>
-                        <div class="project-content">
-                            <div class="project-tags">
-                                <span class="tag">Design</span>
-                                <span class="tag">UI</span>
-                            </div>
-                            <h3>Design Digital</h3>
-                            <p>Criação de layouts e elementos visuais para páginas web, buscando uma interface simples e organizada. Foco em experiência do usuário e hierarquia visual.</p>
-                            <div class="project-tech">Ferramentas: Editores de Imagem, Prototipagem</div>
+                    <div>
+                        <div class="info-card">
+                            <h4>Formação</h4>
+                            <p><strong>Técnico em Informática</strong></p>
+                            <p>EEEP Professora Luiza de Teodoro Vieira</p>
+                            <p>2024 — 2026</p>
                         </div>
-                    </div>
 
-                    <div class="project-card">
-                        <div class="project-image mobile">▢</div>
-                        <div class="project-content">
-                            <div class="project-tags">
-                                <span class="tag">FlutterFlow</span>
-                                <span class="tag">Mobile</span>
-                            </div>
-                            <h3>App de Turismo</h3>
-                            <p>Protótipo de aplicativo de agência de turismo desenvolvido em FlutterFlow, incluindo tela de login e página inicial. Projeto focado em design de apps mobile.</p>
-                            <div class="project-tech">Tech Stack: FlutterFlow</div>
+                        <div class="info-card">
+                            <h4>Áreas de Interesse</h4>
+                            <p>• Desenvolvimento Web</p>
+                            <p>• Design de Interfaces</p>
+                            <p>• Apps Mobile</p>
                         </div>
-                    </div>
 
-                    <div class="project-card">
-                        <div class="project-image game">{ }</div>
-                        <div class="project-content">
-                            <div class="project-tags">
-                                <span class="tag">HTML</span>
-                                <span class="tag">CSS</span>
-                            </div>
-                            <h3>Projetos Acadêmicos</h3>
-                            <p>Diversos projetos desenvolvidos durante o curso técnico, aplicando conceitos de programação web, design e desenvolvimento front-end.</p>
-                            <div class="project-tech">Tech Stack: HTML5, CSS3, Web Design</div>
+                        <div class="info-card">
+                            <h4>Objetivo</h4>
+                            <p>Busco estágio em desenvolvimento web e design para aplicar meus conhecimentos.</p>
                         </div>
                     </div>
                 </div>
@@ -289,56 +300,39 @@
 
                 <div class="timeline">
                     <div class="timeline-item current">
-                        <div class="timeline-year">2024 — 2026 (Cursando 3º ano)</div>
-                        <h4>Técnico em Informática (Integral)</h4>
+                        <div class="timeline-year">2024 — 2026 (Em andamento)</div>
+                        <h4>Técnico em Informática</h4>
                         <p><strong>EEEP Professora Luiza de Teodoro Vieira</strong></p>
                         <p>Pacatuba-CE</p>
-                        <p>Ensino Médio Integrado ao Curso Técnico em Informática. Formação completa abrangendo desenvolvimento web, programação, design digital e tecnologias da informação.</p>
+                        <p>Ensino Médio Integrado ao Técnico em Informática.</p>
+                    </div>
+
+                    <div class="timeline-item current">
+                        <div class="timeline-year">2026 (Em andamento)</div>
+                        <h4>Inglês - A1 ao A2</h4>
+                        <p><strong>Centro de Línguas do Maracanaú (CLM)</strong></p>
+                        <p>Curso de inglês com foco em comunicação básica e intermediária.</p>
                     </div>
 
                     <div class="timeline-item">
-                        <div class="timeline-year">2024</div>
-                        <h4>Fábrica de Programadores</h4>
-                        <p><strong>Universidade Aberta do Nordeste (UANE)</strong></p>
-                        <p>Curso voltado para aprendizado de programação com games e IA.</p>
+                        <div class="timeline-year">2026 (conclusão em maio)</div>
+                        <h4>Inglês para Viagem</h4>
+                        <p><strong>Centro de Línguas do Maracanaú (CLM)</strong></p>
+                        <p>Inglês focado em situações práticas de viagem e conversação.</p>
                     </div>
-
+            
                     <div class="timeline-item">
-                        <div class="timeline-year">2024</div>
+                        <div class="timeline-year">2026</div>
                         <h4>Curso de Tecnologia</h4>
                         <p><strong>Huawei</strong></p>
-                        <p>Certificação em tecnologia pela Huawei, aprofundando conhecimentos em tecnologias emergentes.</p>
+                        <p>Certificação em tecnologia.</p>
                     </div>
 
                     <div class="timeline-item">
-                        <div class="timeline-year">2026 (Em andamento)</div>
-                        <h4>Inglês</h4>
-                        <p><strong>Centro de Línguas do Maracanaú (CLM)</strong></p>
-                        <p>Curso de inglês com foco em comunicação e inglês para viagens.</p>
-                    </div>
-                </div>
-            </section>
-
-            <!-- EXPERIÊNCIAS -->
-            <section id="experiencias" style="padding: 120px 5%;">
-                <div class="section-header">
-                    <div class="section-number">05 — Experiências</div>
-                    <h2>Participações & Eventos</h2>
-                </div>
-
-                <div class="about-grid">
-                    <div class="info-card" style="opacity: 1; transform: none;">
-                        <h4>FEBROTEC 2024</h4>
-                        <p><strong>Recepcionista</strong></p>
-                        <p>Feira de Cursos da Escola</p>
-                        <p>Atuação como recepcionista na feira de apresentação dos cursos técnicos oferecidos pela escola.</p>
-                    </div>
-
-                    <div class="info-card" style="opacity: 1; transform: none;">
-                        <h4>FEBROCIC 2025</h4>
-                        <p><strong>Recepcionista</strong></p>
-                        <p>Feira de Cursos da Escola</p>
-                        <p>Participação como recepcionista na feira científica e de cursos da instituição.</p>
+                        <div class="timeline-year">2025</div>
+                        <h4>Fábrica de Programadores</h4>
+                        <p><strong>UANE</strong></p>
+                        <p>Curso voltado para desenvolvimento de software.</p>
                     </div>
                 </div>
             </section>
@@ -346,9 +340,9 @@
             <!-- CONTATO -->
             <section id="contato">
                 <div class="contact-section">
-                    <div class="section-number">06 — Contato</div>
+                    <div class="section-number">05 — Contato</div>
                     <h2>Vamos Conversar?</h2>
-                    <p>Estou aberta para oportunidades de estágio, colaborações e projetos. Se você tem uma ideia ou quer saber mais sobre meu trabalho, será um prazer conversar!</p>
+                    <p>Aberta para oportunidades de estágio e projetos.</p>
 
                     <div class="hero-buttons">
                         <a href="mailto:lliviaferreiradesousa@gmail.com" class="btn-primary"><span>Enviar E-mail</span></a>
@@ -367,8 +361,8 @@
                         </div>
                         <div class="contact-item">
                             <span>◉</span>
-                            <p>Localização</p>
-                            <a>Jeressati 3, Pacatuba-CE</a>
+                            <p>Local</p>
+                            <a>Pacatuba-CE</a>
                         </div>
                     </div>
                 </div>
@@ -377,13 +371,12 @@
 
         <!-- FOOTER -->
         <footer>
-            <p><strong>LÍVIA FERREIRA DE SOUSA</strong> — Desenvolvedora Web & Designer</p>
-            <p>Estudante de Técnico em Informática em Pacatuba-CE</p>
-            <p>© 2026 — Todos os direitos reservados</p>
+            <p><strong>LÍVIA FERREIRA DE SOUSA</strong></p>
+            <p>Desenvolvedora Web & Designer</p>
+            <p>© 2026</p>
         </footer>
     </div>
 
-    <!-- JavaScript -->
     <script src="script.js"></script>
 </body>
 </html>
